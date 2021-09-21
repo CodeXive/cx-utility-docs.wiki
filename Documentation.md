@@ -9,7 +9,7 @@
 
 ## Configuration
 
-More configurations can be added depending upon your choice of colors and positioning of UI elements
+More configurations can be added depending upon your choice of colors and positioning of UI elements. Some default configs are already added, which can be used as a base to create configuration of your choice
 
 ```lua
 Config = {}
@@ -153,6 +153,15 @@ TriggerEvent('CX-Utility:ShowAction', Label, Style (Optional))
 TriggerEvent('CX-Utility:ShowAction', 'Access Garage', 'Key E')
 ```
 
+#### Positions
+- LEFT_TOP
+- LEFT_MIDDLE
+- LEFT_BOTTOM
+- CENTER_TOP
+- CENTER_BOTTOM
+- RIGHT_TOP
+- RIGHT_MIDDLE
+- RIGHT_BOTTOM
 
 
 ## Progress
@@ -183,6 +192,16 @@ TriggerEvent('CX-Utility:ShowNotification', Label, Style (Optional))
 ```lua
 TriggerEvent('CX-Utility:ShowNotification', 'Message Sent', 'Success')
 ```
+#### Positions
+- LEFT_TOP
+- LEFT_MIDDLE
+- LEFT_BOTTOM
+- CENTER_TOP
+- CENTER_BOTTOM
+- RIGHT_TOP
+- RIGHT_MIDDLE
+- RIGHT_BOTTOM
+
 ## About Us
 
 https://discord.com/invite/XJg7VT3REs
