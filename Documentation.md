@@ -9,7 +9,7 @@
 
 ## Configuration
 
-More configurations can be added depending upon your choice of colors and positioning of UI elements. Some default configs are already added, which can be used as a base to create configuration of your choice
+More configurations can be added depending upon your choice of colors and positioning of UI elements. Some default configs are already added, which can be used as a base to create a configuration of your choice
 
 ```lua
 Config = {}
@@ -182,7 +182,8 @@ TriggerEvent('CX-Utility:ShowNotification', 'Message Sent', 'Success')
 - RIGHT_TOP
 - RIGHT_MIDDLE
 - RIGHT_BOTTOM
-
+#### Images
+![Notification Image](https://cdn.discordapp.com/attachments/809715357866000395/889922075643478036/notifications.png)
 
 ## Progress
 
@@ -202,6 +203,8 @@ TriggerEvent('CX-Utility:ShowNotification', 'Message Sent', 'Success')
 #### Positions
 - CENTER_TOP
 - CENTER_BOTTOM
+
+#### Images
 
 ### Cancelled Progress Bar
 #### How to trigger
