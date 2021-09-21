@@ -9,6 +9,8 @@
 
 ## Configuration
 
+More configurations can be added depending upon your choice of colors and positioning of UI elements
+
 ```lua
 Config = {}
 
