@@ -152,7 +152,31 @@ TriggerEvent('CX-Utility:ShowAction', Label, Style (Optional))
 ```lua
 TriggerEvent('CX-Utility:ShowAction', 'Access Garage', 'Key E')
 ```
+```lua
+Citizen.CreateThread(function()
+    local ZoneEntered = false
+    while true do
+        local ped = PlayerPedId()
+        local InArea = false
+        local distance = #(GetEntityCoords(ped)-vector3(0,0,0))
+        if distance <= 5.0 then
+            InArea  = true
+        end
+        
+        if InArea and not ZoneEntered then
+            ZoneEntered = true
+            TriggerEvent('CX-Utility:ShowAction', 'Access Garage', 'Key E')
+        end
 
+        if not InArea and ZoneEntered then
+            ZoneEntered = false
+            TriggerEvent('CX-Utility:HideAction')
+        end
+
+        Citizen.Wait(50)
+    end
+end)
+```
 #### Positions
 - LEFT_TOP
 - LEFT_MIDDLE
