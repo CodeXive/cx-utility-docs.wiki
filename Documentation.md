@@ -145,7 +145,7 @@ Config.Styles = {
 TriggerEvent('CX-Utility:ShowAction', Label, Style (Optional))
 ```
 
-### Example:
+### Example
 ```lua
 TriggerEvent('CX-Utility:ShowAction', 'Access Garage', 'Key E')
 ```
