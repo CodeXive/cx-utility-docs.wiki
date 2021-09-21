@@ -146,11 +146,16 @@ Config.Styles = {
 ```lua
 TriggerEvent('CX-Utility:ShowAction', Label, Style (Optional))
 ```
-
+```lua
+TriggerEvent('CX-Utility:HideAction')
+```
 #### Example
 ***Key E*** should be present in Configuration
 ```lua
 TriggerEvent('CX-Utility:ShowAction', 'Access Garage', 'Key E')
+```
+```lua
+TriggerEvent('CX-Utility:HideAction')
 ```
 ```lua
 Citizen.CreateThread(function()
@@ -224,6 +229,17 @@ TriggerEvent('CX-Utility:ShowNotification', Label, Style (Optional))
 #### Example
 ```lua
 TriggerEvent('CX-Utility:ShowNotification', 'Message Sent', 'Success')
+```
+```lua
+TriggerEvent('CX-Utility:ShowProgress', Callback, Label, LabelOnComplete, Time, Style)
+    TriggerEvent('CX-Utility:ShowProgress', function(IsCancelled)
+        if IsCancelled then
+            return
+        end
+
+        -- Run your code
+
+    end, 'Farming Weed', 'Weed Farmed', 5, 'Striped')
 ```
 #### Positions
 - CENTER_TOP
