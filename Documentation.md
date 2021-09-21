@@ -260,4 +260,4 @@ This is automatically triggered if there is an ongoing progress and the user pre
 ![Progress Bar Cancelled](https://cdn.discordapp.com/attachments/809715357866000395/889918330314567680/progressbarcancelled.png)
 ## About Us
 
-https://discord.com/invite/XJg7VT3REs
+https://discord.com/invite/pKPsqW38xw
