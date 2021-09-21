@@ -132,3 +132,7 @@ Config.Styles = {
     }
 }
 ```
+
+## About Us
+
+https://discord.com/invite/XJg7VT3REs
