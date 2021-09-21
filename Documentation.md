@@ -164,25 +164,6 @@ TriggerEvent('CX-Utility:ShowAction', 'Access Garage', 'Key E')
 - RIGHT_BOTTOM
 
 
-## Progress
-
-There are two types of the progress bar
-- Progress Bar Loader
-- When the progress bar is cancelled
-
-### Progress Bar Loader
-#### How to trigger
-```lua
-TriggerEvent('CX-Utility:ShowNotification', Label, Style (Optional))
-```
-#### Example
-```lua
-TriggerEvent('CX-Utility:ShowNotification', 'Message Sent', 'Success')
-```
-### Cancelled Progress Bar
-#### How to trigger
-#### Example
-
 ## Notifications
 #### How to trigger
 ```lua
@@ -201,6 +182,33 @@ TriggerEvent('CX-Utility:ShowNotification', 'Message Sent', 'Success')
 - RIGHT_TOP
 - RIGHT_MIDDLE
 - RIGHT_BOTTOM
+
+
+## Progress
+
+There are two types of the progress bar
+- Progress Bar Loader
+- When the progress bar is cancelled
+
+### Progress Bar Loader
+#### How to trigger
+```lua
+TriggerEvent('CX-Utility:ShowNotification', Label, Style (Optional))
+```
+#### Example
+```lua
+TriggerEvent('CX-Utility:ShowNotification', 'Message Sent', 'Success')
+```
+#### Positions
+- CENTER_TOP
+- CENTER_BOTTOM
+
+### Cancelled Progress Bar
+#### How to trigger
+#### Example
+#### Positions
+- CENTER_TOP
+- CENTER_BOTTOM
 
 ## About Us
 
