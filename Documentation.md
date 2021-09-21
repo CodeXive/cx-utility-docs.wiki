@@ -2,7 +2,7 @@
 
 ## Configuration
 - [Configuration](https://github.com/CodeXive/cx-utility-docs/wiki/Documentation#configuration)
-
+- [About Us](https://github.com/CodeXive/cx-utility-docs/wiki/Documentation#about-us)
 
 ```lua
 Config = {}
