@@ -11,6 +11,11 @@
 
 More configurations can be added depending upon your choice of colors and positioning of UI elements. Some default configs are already added, which can be used as a base to create a configuration of your choice
 
+There are three sections inside Config
+- Action
+- Notification
+- ProgressBar
+
 ```lua
 Config = {}
 
@@ -247,7 +252,7 @@ end, 'Farming Weed', 'Weed Farmed', 5, 'Striped')
 ![Progress Bar Completed](https://cdn.discordapp.com/attachments/809715357866000395/889918314111987742/progressbarcomplete.png)
 ### Cancelled Progress Bar
 #### How to trigger
-#### Example
+This is automatically handled by the script. You can change the look n feel of the "Cancelled Bar" by editing ***ProgressCancelled*** part in the configuration
 #### Positions
 - CENTER_TOP
 - CENTER_BOTTOM
