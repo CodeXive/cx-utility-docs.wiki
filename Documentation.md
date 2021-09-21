@@ -200,6 +200,7 @@ end)
 TriggerEvent('CX-Utility:ShowNotification', Label, Style (Optional))
 ```
 #### Example
+***Success*** should be present in Configuration
 ```lua
 TriggerEvent('CX-Utility:ShowNotification', 'Message Sent', 'Success')
 ```
@@ -242,7 +243,7 @@ end, 'Farming Weed', 'Weed Farmed', 5, 'Striped')
 - CENTER_BOTTOM
 
 #### Images
-![Progress Bar Loading](https://cdn.discordapp.com/attachments/809715357866000395/889918293752836096/progressbar.png)
+![Progress Bar Loading](https://cdn.discordapp.com/attachments/809715357866000395/889918293752836096/progressbar.png) <br>
 ![Progress Bar Completed](https://cdn.discordapp.com/attachments/809715357866000395/889918314111987742/progressbarcomplete.png)
 ### Cancelled Progress Bar
 #### How to trigger
