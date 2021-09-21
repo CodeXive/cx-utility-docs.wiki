@@ -140,12 +140,17 @@ Config.Styles = {
 
 ## Actions
 
+### How to trigger
 ```lua
 TriggerEvent('CX-Utility:ShowAction', Label, Style (Optional))
 ```
+
+### Example:
 ```lua
 TriggerEvent('CX-Utility:ShowAction', 'Access Garage', 'Key E')
 ```
+
+
 
 ## Progress
 ## Notifications
