@@ -146,6 +146,7 @@ TriggerEvent('CX-Utility:ShowAction', Label, Style (Optional))
 ```
 
 ### Example
+**Key E** should be present in Configuration
 ```lua
 TriggerEvent('CX-Utility:ShowAction', 'Access Garage', 'Key E')
 ```
