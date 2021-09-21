@@ -139,6 +139,14 @@ Config.Styles = {
 ```
 
 ## Actions
+
+```lua
+TriggerEvent('CX-Utility:ShowAction', Label, Style (Optional))
+```
+```lua
+TriggerEvent('CX-Utility:ShowAction', 'Access Garage', 'Key E')
+```
+
 ## Progress
 ## Notifications
 
