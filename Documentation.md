@@ -224,22 +224,18 @@ There are two types of the progress bar
 ### Progress Bar Loader
 #### How to trigger
 ```lua
-TriggerEvent('CX-Utility:ShowNotification', Label, Style (Optional))
+TriggerEvent('CX-Utility:ShowProgress', Callback, Label, LabelOnComplete, Time, Style)
 ```
 #### Example
 ```lua
-TriggerEvent('CX-Utility:ShowNotification', 'Message Sent', 'Success')
-```
-```lua
-TriggerEvent('CX-Utility:ShowProgress', Callback, Label, LabelOnComplete, Time, Style)
-    TriggerEvent('CX-Utility:ShowProgress', function(IsCancelled)
+TriggerEvent('CX-Utility:ShowProgress', function(IsCancelled)
         if IsCancelled then
             return
         end
 
         -- Run your code
 
-    end, 'Farming Weed', 'Weed Farmed', 5, 'Striped')
+end, 'Farming Weed', 'Weed Farmed', 5, 'Striped')
 ```
 #### Positions
 - CENTER_TOP
