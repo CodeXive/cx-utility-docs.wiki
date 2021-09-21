@@ -162,7 +162,8 @@ TriggerEvent('CX-Utility:ShowAction', 'Access Garage', 'Key E')
 - RIGHT_TOP
 - RIGHT_MIDDLE
 - RIGHT_BOTTOM
-
+#### Images
+![Action Image](https://cdn.discordapp.com/attachments/809715357866000395/889915998440919040/action.png)
 
 ## Notifications
 #### How to trigger
@@ -205,14 +206,16 @@ TriggerEvent('CX-Utility:ShowNotification', 'Message Sent', 'Success')
 - CENTER_BOTTOM
 
 #### Images
-
+![Progress Bar Loading](https://cdn.discordapp.com/attachments/809715357866000395/889918293752836096/progressbar.png)
+![Progress Bar Completed](https://cdn.discordapp.com/attachments/809715357866000395/889918314111987742/progressbarcomplete.png)
 ### Cancelled Progress Bar
 #### How to trigger
 #### Example
 #### Positions
 - CENTER_TOP
 - CENTER_BOTTOM
-
+#### Images
+![Progress Bar Cancelled](https://cdn.discordapp.com/attachments/809715357866000395/889918330314567680/progressbarcancelled.png)
 ## About Us
 
 https://discord.com/invite/XJg7VT3REs
