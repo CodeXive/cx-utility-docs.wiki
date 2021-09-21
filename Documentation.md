@@ -252,7 +252,7 @@ end, 'Farming Weed', 'Weed Farmed', 5, 'Striped')
 ![Progress Bar Completed](https://cdn.discordapp.com/attachments/809715357866000395/889918314111987742/progressbarcomplete.png)
 ### Cancelled Progress Bar
 #### How to trigger
-This is automatically handled by the script. You can change the look n feel of the "Cancelled Bar" by editing ***ProgressCancelled*** part in the configuration
+This is automatically triggered if there is an ongoing progress and the user presses "X". You can change the look n feel of the "Cancelled Bar" by editing ***ProgressCancelled*** part in the configuration
 #### Positions
 - CENTER_TOP
 - CENTER_BOTTOM
