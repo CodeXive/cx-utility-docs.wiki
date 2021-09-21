@@ -1,6 +1,7 @@
 # Table of Contents
 
-##Configuration
+## Configuration
+
 ```lua
 Config = {}
 
