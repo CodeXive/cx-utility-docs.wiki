@@ -157,7 +157,7 @@ TriggerEvent('CX-Utility:ShowAction', 'Access Garage', 'Key E')
 
 There are two types of the progress bar
 - Progress Bar Loader
-- When the progress bar is canceled
+- When the progress bar is cancelled
 
 ### Progress Bar Loader
 #### How to trigger
@@ -173,7 +173,14 @@ TriggerEvent('CX-Utility:ShowNotification', 'Message Sent', 'Success')
 #### Example
 
 ## Notifications
-
+#### How to trigger
+```lua
+TriggerEvent('CX-Utility:ShowNotification', Label, Style (Optional))
+```
+#### Example
+```lua
+TriggerEvent('CX-Utility:ShowNotification', 'Message Sent', 'Success')
+```
 ## About Us
 
 https://discord.com/invite/XJg7VT3REs
