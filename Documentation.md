@@ -1,7 +1,7 @@
 # Table of Contents
 
 ## Configuration
--[Configuration](https://github.com/CodeXive/cx-utility-docs/wiki/Documentation#configuration)
+- [Configuration](https://github.com/CodeXive/cx-utility-docs/wiki/Documentation#configuration)
 
 
 ```lua
