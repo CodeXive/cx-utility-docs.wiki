@@ -140,12 +140,12 @@ Config.Styles = {
 
 ## Actions
 
-### How to trigger
+#### How to trigger
 ```lua
 TriggerEvent('CX-Utility:ShowAction', Label, Style (Optional))
 ```
 
-### Example
+#### Example
 ***Key E*** should be present in Configuration
 ```lua
 TriggerEvent('CX-Utility:ShowAction', 'Access Garage', 'Key E')
