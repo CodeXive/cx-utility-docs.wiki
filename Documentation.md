@@ -1,8 +1,13 @@
 # Table of Contents
 
-## Configuration
 - [Configuration](https://github.com/CodeXive/cx-utility-docs/wiki/Documentation#configuration)
+- [Actions](https://github.com/CodeXive/cx-utility-docs/wiki/Documentation#actions)
+- [Progress](https://github.com/CodeXive/cx-utility-docs/wiki/Documentation#progress)
+- [Notifications](https://github.com/CodeXive/cx-utility-docs/wiki/Documentation#notifications)
 - [About Us](https://github.com/CodeXive/cx-utility-docs/wiki/Documentation#about-us)
+
+
+## Configuration
 
 ```lua
 Config = {}
@@ -132,6 +137,10 @@ Config.Styles = {
     }
 }
 ```
+
+## Actions
+## Progress
+## Notifications
 
 ## About Us
 
