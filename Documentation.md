@@ -154,6 +154,18 @@ TriggerEvent('CX-Utility:ShowAction', 'Access Garage', 'Key E')
 
 
 ## Progress
+### Progress Bar
+#### How to trigger
+```lua
+TriggerEvent('CX-Utility:ShowNotification', Label, Style (Optional))
+```
+Example
+```lua
+TriggerEvent('CX-Utility:ShowNotification', 'Message Sent', 'Success')
+```
+### Cancel Progress Bar
+
+
 ## Notifications
 
 ## About Us
