@@ -1,11 +1,18 @@
 # Table of Contents
 
+- [Repositories](https://github.com/CodeXive/cx-utility-docs/wiki/Documentation#repositories)
 - [Configuration](https://github.com/CodeXive/cx-utility-docs/wiki/Documentation#configuration)
 - [Actions](https://github.com/CodeXive/cx-utility-docs/wiki/Documentation#actions)
 - [Progress](https://github.com/CodeXive/cx-utility-docs/wiki/Documentation#progress)
 - [Notifications](https://github.com/CodeXive/cx-utility-docs/wiki/Documentation#notifications)
 - [About Us](https://github.com/CodeXive/cx-utility-docs/wiki/Documentation#about-us)
 
+
+## Repositories
+- [User Interface](https://github.com/CodeXive/cx-utility-ui) (Angular Framework)
+- [Script](https://github.com/CodeXive/cx-utility) (Lua)
+
+You are encouraged to make contributions in the above repositories
 
 ## Configuration
 
